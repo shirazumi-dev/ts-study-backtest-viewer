@@ -1,0 +1,202 @@
+[
+  {
+    "id": "tx-20261001-001",
+    "executedAt": "2026-10-01T09:15:22+09:00",
+    "symbol": "BTC/JPY",
+    "side": "buy",
+    "quantity": 0.05,
+    "price": 9800000,
+    "fee": 490,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261001-002",
+    "executedAt": "2026-10-01T10:30:00+09:00",
+    "symbol": "7203",
+    "side": "buy",
+    "quantity": 100,
+    "price": 2500,
+    "fee": 250,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261002-001",
+    "executedAt": "2026-10-02T13:45:10+09:00",
+    "symbol": "BTC/JPY",
+    "side": "sell",
+    "quantity": 0.05,
+    "price": 9950000,
+    "fee": 497,
+    "profitLoss": 6513
+  },
+  {
+    "id": "tx-20261005-001",
+    "executedAt": "2026-10-05T09:05:00+09:00",
+    "symbol": "6758",
+    "side": "buy",
+    "quantity": 100,
+    "price": 4100,
+    "fee": 410,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261006-001",
+    "executedAt": "2026-10-06T14:20:15+09:00",
+    "symbol": "7203",
+    "side": "sell",
+    "quantity": 100,
+    "price": 2580,
+    "fee": 258,
+    "profitLoss": 7492
+  },
+  {
+    "id": "tx-20261007-001",
+    "executedAt": "2026-10-07T11:00:35+09:00",
+    "symbol": "BTC/JPY",
+    "side": "buy",
+    "quantity": 0.1,
+    "price": 10100000,
+    "fee": 1010,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261008-001",
+    "executedAt": "2026-10-08T15:00:00+09:00",
+    "symbol": "6758",
+    "side": "sell",
+    "quantity": 100,
+    "price": 3950,
+    "fee": 395,
+    "profitLoss": -15805
+  },
+  {
+    "id": "tx-20261010-001",
+    "executedAt": "2026-10-10T22:15:00+09:00",
+    "symbol": "BTC/JPY",
+    "side": "sell",
+    "quantity": 0.1,
+    "price": 9900000,
+    "fee": 990,
+    "profitLoss": -22000
+  },
+  {
+    "id": "tx-20261012-001",
+    "executedAt": "2026-10-12T09:30:45+09:00",
+    "symbol": "7203",
+    "side": "buy",
+    "quantity": 200,
+    "price": 2600,
+    "fee": 520,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261013-001",
+    "executedAt": "2026-10-13T10:10:20+09:00",
+    "symbol": "6758",
+    "side": "buy",
+    "quantity": 100,
+    "price": 4050,
+    "fee": 405,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261015-001",
+    "executedAt": "2026-10-15T18:40:00+09:00",
+    "symbol": "BTC/JPY",
+    "side": "buy",
+    "quantity": 0.08,
+    "price": 9750000,
+    "fee": 780,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261016-001",
+    "executedAt": "2026-10-16T11:15:00+09:00",
+    "symbol": "7203",
+    "side": "sell",
+    "quantity": 200,
+    "price": 2650,
+    "fee": 530,
+    "profitLoss": 8950
+  },
+  {
+    "id": "tx-20261019-001",
+    "executedAt": "2026-10-19T13:00:10+09:00",
+    "symbol": "6758",
+    "side": "sell",
+    "quantity": 100,
+    "price": 4200,
+    "fee": 420,
+    "profitLoss": 14175
+  },
+  {
+    "id": "tx-20261020-001",
+    "executedAt": "2026-10-20T08:55:30+09:00",
+    "symbol": "BTC/JPY",
+    "side": "sell",
+    "quantity": 0.08,
+    "price": 10200000,
+    "fee": 816,
+    "profitLoss": 34404
+  },
+  {
+    "id": "tx-20261021-001",
+    "executedAt": "2026-10-21T10:45:00+09:00",
+    "symbol": "7203",
+    "side": "buy",
+    "quantity": 100,
+    "price": 2620,
+    "fee": 262,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261022-001",
+    "executedAt": "2026-10-22T14:10:00+09:00",
+    "symbol": "6758",
+    "side": "buy",
+    "quantity": 200,
+    "price": 4150,
+    "fee": 830,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261023-001",
+    "executedAt": "2026-10-23T11:30:00+09:00",
+    "symbol": "7203",
+    "side": "sell",
+    "quantity": 100,
+    "price": 2610,
+    "fee": 261,
+    "profitLoss": -1523
+  },
+  {
+    "id": "tx-20261024-001",
+    "executedAt": "2026-10-24T16:20:00+09:00",
+    "symbol": "BTC/JPY",
+    "side": "buy",
+    "quantity": 0.12,
+    "price": 10300000,
+    "fee": 1236,
+    "profitLoss": 0
+  },
+  {
+    "id": "tx-20261026-001",
+    "executedAt": "2026-10-26T09:15:00+09:00",
+    "symbol": "6758",
+    "side": "sell",
+    "quantity": 200,
+    "price": 4300,
+    "fee": 860,
+    "profitLoss": 28310
+  },
+  {
+    "id": "tx-20261026-002",
+    "executedAt": "2026-10-26T14:50:00+09:00",
+    "symbol": "BTC/JPY",
+    "side": "sell",
+    "quantity": 0.12,
+    "price": 10450000,
+    "fee": 1254,
+    "profitLoss": 15510
+  }
+]
