@@ -10,12 +10,13 @@ export function TradeTable({ trades }: Props) {
   return (
     <table style={{ width: "100%", borderCollapse: "collapse" }}>
       <thead>
-        <tr style={{ backgroundColor: "#f4f4f4", borderBottom: "2px solid #ddd", textAlign: "left" }}>
+        <tr style={{ backgroundColor: "#f4f4f4", borderBottom: "2px solid #ddd" }}>
           <th style={thStyle}>日時</th>
           <th style={thStyle}>銘柄</th>
           <th style={thStyle}>売買</th>
           <th style={thStyle}>数量</th>
           <th style={thStyle}>価格</th>
+          <th style={thStyle}>売買代金</th>
           <th style={thStyle}>手数料</th>
           <th style={thStyle}>損益</th>
         </tr>
@@ -31,10 +32,28 @@ export function TradeTable({ trades }: Props) {
               <SideBadge side={trade.side} />
             </td>
             <td style={tdStyle}>{trade.quantity}</td>
-            <td style={tdStyle}>{formatCurrency(trade.price)}</td>
-            <td style={tdStyle}>{formatCurrency(trade.fee)}</td>
-            <td style={{ ...tdStyle, color: getProfitLossColor(trade.profitLoss), fontWeight: "bold" }}>
-              {trade.side === "buy" ? "-" : formatCurrency(trade.profitLoss)}
+            <td style={tdStyle}>
+              <span style={{ ...amountBoxStyle, minWidth: "12ch" }}>{formatCurrency(trade.price)}</span>
+            </td>
+            <td style={tdStyle}>
+              <span style={{ ...amountBoxStyle, minWidth: "11ch" }}>
+                {formatCurrency(trade.quantity * trade.price)}
+              </span>
+            </td>
+            <td style={tdStyle}>
+              <span style={{ ...amountBoxStyle, minWidth: "6ch" }}>{formatCurrency(trade.fee)}</span>
+            </td>
+            <td style={tdStyle}>
+              <span
+                style={{
+                  ...amountBoxStyle,
+                  minWidth: "9ch",
+                  color: getProfitLossColor(trade.profitLoss),
+                  fontWeight: "bold",
+                }}
+              >
+                {trade.side === "buy" ? "-" : formatCurrency(trade.profitLoss)}
+              </span>
             </td>
           </tr>
         ))}
@@ -62,5 +81,6 @@ function SideBadge({ side }: { side: Trade["side"] }) {
   );
 }
 
-const thStyle: CSSProperties = { padding: "12px 8px", fontSize: "14px", color: "#666" };
-const tdStyle: CSSProperties = { padding: "12px 8px", fontSize: "14px" };
+const thStyle: CSSProperties = { padding: "12px 8px", fontSize: "14px", color: "#666", textAlign: "center" };
+const tdStyle: CSSProperties = { padding: "12px 8px", fontSize: "14px", fontVariantNumeric: "tabular-nums" };
+const amountBoxStyle: CSSProperties = { display: "inline-block", textAlign: "right" };
